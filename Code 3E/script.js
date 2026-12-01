@@ -2,7 +2,6 @@
 console.log("javaScript Poliban Digicraft Studio digunakan");
 
 /* A. Logika Untuk Halaman Produk (produk.html)*/
-
 // 1. Fungsi konfirmasi pemesanan paket layanan
 function pesanpaket(namapaket, harga) {
     let konfirmasi = confirm(
@@ -38,9 +37,7 @@ function hitungEstimasi() {
     // Aksen warna teal poliban
 }
 
-
 /* Logika Untuk halaman kontak - dynamic from input*/
-
 // hitungan indexs untuk penomran field dinamis
 let jumlahLink = 1;
 
@@ -57,7 +54,10 @@ function tambahInputLink() {
     divBaru.id = "referensi-row" + jumlahLink;
 
     // 3. masukkan template html untuk inputan baru beserta tombol hapus
-    divBaru.innerHTML = ;
+    divBaru.innerHTML = `
+    <input type="url" name="referensi_link[]" placeholder="https://contoh-website-acuan-${jumlahLink}.com" class="input-dynamic">
+    <button type="button" class="btn-hapus" onclick="hapusInputLink('$(divBaru.id)')">Hapus</button>
+    `;
 
     // 4. Sisipkan elemen baru ke dalam container DOM
     container.appendChild(divBaru);
