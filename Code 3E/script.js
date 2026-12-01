@@ -19,7 +19,7 @@ function pesanpaket(namapaket, harga) {
 function hitungEstimasi() {
     let paketSelect = document.getElementById("pilihan-paket");
     let addonSelect = document.getElementById("layanan-tambahan");
-    let hasilText = document.getElementById(hasil - estimasi);
+    let hasilText = document.getElementById("hasil-estimasi");
 
     // Validasi pemilihan paket dasar
     if (!paketSelect.value) {
@@ -27,8 +27,8 @@ function hitungEstimasi() {
         return;
     }
 
-    let hargaDasar = perseint(paketSelect.value);
-    let biayaTambahan = perseint(addonSelect.value);
+    let hargaDasar = parseInt(paketSelect.value);
+    let biayaTambahan = parseInt(addonSelect.value);
     let total = hargaDasar + biayaTambahan;
 
     // Tampilkan hasil ke DOM dengan format rupiah
