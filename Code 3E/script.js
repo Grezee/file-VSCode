@@ -50,13 +50,13 @@ function tambahInputLink() {
 
     // 2. buat elemen baris warpper baru
     let divBaru = document.createElement("div");
-    divBaru.classsName = "dynamic-input-row";
+    divBaru.className = "dynamic-input-row";
     divBaru.id = "referensi-row" + jumlahLink;
 
     // 3. masukkan template html untuk inputan baru beserta tombol hapus
     divBaru.innerHTML = `
     <input type="url" name="referensi_link[]" placeholder="https://contoh-website-acuan-${jumlahLink}.com" class="input-dynamic">
-    <button type="button" class="btn-hapus" onclick="hapusInputLink('$(divBaru.id)')">Hapus</button>
+    <button type="button" class="btn-hapus" onclick="hapusInputLink('${divBaru.id}')">Hapus</button>
     `;
 
     // 4. Sisipkan elemen baru ke dalam container DOM
